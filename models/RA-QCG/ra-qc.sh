@@ -1,0 +1,2 @@
+# an example
+python qwen_correct_qa_raft.py --test_file /new_disk2/kepu_zhang/kuaishou/FlashRAG/datasets/2wikimultihopqa/2wikimultihopqa/dev.jsonl --output_file 2wiki_qwen_raft_01.jsonl --retrieve_file /new_disk2/kepu_zhang/kuaishou/FlashRAG/examples/quick_start/output_1229/2wikimultihopqa_2024_12_23_22_35_data_0_model_r_correct_r_1223_20

@@ -1,0 +1,1 @@
+python merge_sft_lora.py --base_model_name '/LLMs/Qwen2-7B-Instruct' --lora_name /saves/Qwen2-7B-Instruct/lora/ --save_directory ./merge/lay_sft_tree
